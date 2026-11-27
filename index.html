@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <title>ئەفسانە AFSANA | بطاقة الزبون</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="brand">
+      <div class="mark">A</div>
+      <div><div class="brand-name">ئەفسانە <span>AFSANA</span></div><small>نحن الأسطورة في الطعم</small></div>
+    </header>
+
+    <section class="hero">
+      <span class="eyebrow">بطاقة زبائن ئەفسانە</span>
+      <h1>كل زيارة إلها طعم أحلى ❤️</h1>
+      <p>سجّل بطاقتك حتى توصلك عروضنا وأخبار الوجبات الجديدة.</p>
+    </section>
+
+    <form id="joinForm" class="panel">
+      <label for="customerName">الاسم</label>
+      <input id="customerName" name="name" autocomplete="name" placeholder="اكتب اسمك" required>
+      <label for="customerPhone">رقم الهاتف</label>
+      <input id="customerPhone" name="phone" inputmode="tel" autocomplete="tel" placeholder="07xxxxxxxxx" required>
+      <label class="consent"><input id="consent" type="checkbox" required> أوافق على استلام عروض وإشعارات من مطعم ئەفسانە، ويمكنني إلغاء الاشتراك لاحقاً.</label>
+      <button type="submit">انضم إلى بطاقة ئەفسانە</button>
+      <p id="formMessage" class="message" role="status"></p>
+    </form>
+
+    <section class="notice">
+      <strong>معلومة مهمة</strong>
+      <p>هذه نسخة أولية لتسجيل المهتمين. التسجيل وحده لا يفعّل تنبيهات الاقتراب تلقائياً؛ سنربطها لاحقاً بـ Google Wallet أو Apple Wallet بعد إعداد حسابات المطوّر والتحقق من موقع المطعم.</p>
+    </section>
+    <footer>© ئەفسانە AFSANA</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
